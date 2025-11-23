@@ -1,0 +1,197 @@
+/*VARIABLES*/
+
+:root {
+    --color-marron: #644531;
+    --color-beige: #E0C79D;
+    --color-noir: #222124;
+    --font-title: 'Upheaval TT (BRK)', sans-serif;
+    --font-text: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    font-family: var(--font-text);
+    background-color: var(--color-noir);
+    color: var(--color-beige);
+    line-height: 1.6;
+    color: var(--color-noir);
+}
+
+
+/*HEADER*/
+header {
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+    background-color: var(--color-marron);
+    height: 100px;
+    position: sticky;
+    border: solid var(--color-beige) 5px;
+}
+
+.logo img {
+    height: 70px;
+    display: block;
+}
+
+.navLinks {
+    display: flex;
+    flex: 1;
+    justify-content: space-evenly;
+    margin-left: 60px;
+}
+
+.navLinks a {
+    color: #fff;
+    text-decoration: none;
+    font-family: var(--font-title);
+    color: var(--color-beige);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 2.5rem;
+    transition: color 0.3s;
+}
+
+.navLinks a:hover {
+    color: var(--color-noir);
+}
+
+.profileIcon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/*MAIN*/
+main {
+    flex: 1;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#recherche {
+    position: relative;
+    width: 30%;
+    border-radius: 10px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    width: 30%;
+    position: relative;
+}
+
+#recherche input {
+    width: 100%;
+    padding: 10px 40px 10px 10px;
+    /* espace pour l'icône à droite */
+    box-sizing: border-box;
+}
+
+#recherche img {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 5em;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: var(--color-beige);
+    font-family: var(--font-title);
+}
+
+#achievements-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 50%;
+    margin: 0 auto;
+}
+
+.achievement {
+    display: flex;
+    align-items: center;
+    background-color: #d2b48c;
+    border: 3px solid #8b5e3c;
+    border-radius: 5px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+
+}
+
+.achievement.locked {
+    background-color: #ccc;
+    /* gris pour succès non débloqué */
+}
+
+.achievement img {
+    width: 80px;
+    height: 80px;
+    margin-right: 20px;
+}
+
+.achievement-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.achievement-title {
+    font-size: 2em;
+    margin-bottom: 8px;
+    font-family: var(--font-title);
+    font-weight: bold;
+}
+
+.achievement-desc {
+    font-size: 1.5em;
+    font-family: var(--font-text);
+    font-weight: bold;
+}
+
+
+
+/*FOOTER*/
+
+footer {
+    background-color: var(--color-marron);
+    color: var(--color-beige);
+    padding: 15px 0;
+    text-align: center;
+    border-top: 2px solid var(--color-noir);
+    border: solid var(--color-beige) 5px;
+}
+
+#footerDiv {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+#footerDiv {
+    margin: 0;
+    font-size: 0.9em;
+}
